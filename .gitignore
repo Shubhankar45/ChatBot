@@ -1,0 +1,95 @@
+# -------------------------------
+# ENVIRONMENT & SECRETS
+# -------------------------------
+.env
+.env.* 
+*.env
+*.key
+*.pem
+*.secret
+secrets.json
+
+# -------------------------------
+# PYTHON FILES
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -------------------------------
+# DISTRIBUTION / PACKAGING
+# -------------------------------
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# -------------------------------
+# PYTHON VIRTUAL ENVIRONMENTS
+# -------------------------------
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# -------------------------------
+# PYTHON LOGS & DATABASES
+# -------------------------------
+*.log
+*.sqlite3
+*.db
+*.sqlite
+*.sql
+*.bak
+
+# -------------------------------
+# IDE / EDITOR FILES
+# -------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------------
+# TESTING & COVERAGE
+# -------------------------------
+.pytest_cache/
+.coverage
+.tox/
+.nox/
+coverage.xml
+htmlcov/
+.cache
+
+# -------------------------------
+# JUPYTER NOTEBOOKS
+# -------------------------------
+.ipynb_checkpoints
+
+# -------------------------------
+# OS SPECIFIC FILES
+# -------------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------------
+# MISC
+# -------------------------------
+*.tmp
+*.bak
+*.old
